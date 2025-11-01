@@ -1,0 +1,41 @@
+# Blender and Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.blend1
+*.blend2
+*.blend
+*.log
+*.tmp
+*.bak
+*.swp
+*.dbf
+*.shp
+*.prj
+*.shx
+*.gcode
+*.tif
+*.wld
+
+# STL and 3D output files
+*.stl
+*.obj
+*.3mf
+
+# VS Code settings
+.vscode/
+
+# MacOS system files
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+
+# Homebrew lock files
+brew.lock
+
+# Misc
+*.old
+*.orig
